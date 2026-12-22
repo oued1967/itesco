@@ -2,8 +2,8 @@
 
 Site d'ITESCO, Information Technologies Services & Consulting (Ouagadougou, Burkina Faso).
 
-- Version française : https://oued1967.github.io/itesco/
-- English version: https://oued1967.github.io/itesco/en/
+- Version française : https://www.itesco.net/
+- English version: https://www.itesco.net/en/
 
 ## Fichiers
 
